@@ -1,0 +1,10 @@
+1. switch-i që jep vlerë
+   a) rreshti - rreshti 9
+   b) vlera për inputin tuaj - per input 3 vlera del 5
+   c) çka ndodh pa default? -- switch expression nuk funksionon pa default
+   'switch' expression does not cover all possible input values
+2. Kushti me && i ndryshimit
+   a) rreshti  b) input true  c) input false
+3. Ndryshimi
+   a) rreshtat  b) pse aty?
+   c) input dhe output-i që del
