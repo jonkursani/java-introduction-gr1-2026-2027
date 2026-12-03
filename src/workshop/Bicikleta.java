@@ -11,7 +11,7 @@ void main() {
         case 2 -> 3.5;
         case 3 -> 5.0;
         case 4 -> 6.0; // ndryshimi
-//        default -> 0.0;
+        default -> 0.0;
     };
     if (rate == 0.0) {
         IO.println("Biçikletë e panjohur.");
